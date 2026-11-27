@@ -125,6 +125,7 @@ function adim(array $s, string $a): array {
         $s['elektrik'] = 0;
         $s['yogunluk'] = false;
         $s['seri'] = 0;
+        // Gün giderinden sonra kasa tam 0 TL ise kantin ertesi gün açılabilir.
         if ($s['gun'] >= 5 || $s['kasa'] < 0 || $s['memnuniyet'] <= 0) {
             $s['bitti'] = true;
             $s['kazandi'] = $s['gun'] === 5 && $s['kasa'] >= 1000 && $s['memnuniyet'] >= 60;
