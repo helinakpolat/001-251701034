@@ -14,3 +14,8 @@ Aynı öğrenci numarasıyla hamleden önceki ve sonraki kasa, memnuniyet ve sto
 ## En çok zorlandığım kural
 
 En çok öğrenci indirimiyle seri bonusunu ayırt etmekte zorlandım. İki denemeyi karşılaştırınca aradaki 10 TL farkı gördüm.
+
+| Deneme turu | Hamle dizisi | Su satışından önce kasa | Satıştan sonra kasa | Kalan su |
+|---|---|---:|---:|---:|
+| 2 | M | 1000 TL | 1009 TL | 7 |
+| 0 | M,M,M | 1060 TL | 1079 TL | 7 |
